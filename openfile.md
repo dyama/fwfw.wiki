@@ -7,7 +7,7 @@
 * --filter="desc1|ext1|desc2|ext2|..." ... 拡張子フィルタを指定します。
 * --title="string" ... タイトルバー文字列を指定します。
 * --initialdir="path" ... 初期のディレクトリを指定します。
-* --multiselect=[true|false] ... 複数のファイルを選択できるようにします。
+* --multiselect ... 複数のファイルを選択できるようにします。
 
 ### 引数
 
